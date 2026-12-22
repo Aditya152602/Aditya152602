@@ -35,7 +35,7 @@
   <circle cx="656.0" cy="50.0" r="3" fill="#E9EDF4" />
   <circle cx="678.0" cy="50.0" r="3" fill="#E9EDF4" />
   <circle cx="700.0" cy="230.0" r="3" fill="#E9EDF4" />
-  <text x="40.0" y="252" font-size="11" fill="#8B95A7" text-anchor="middle" font-family="Segoe UI, sans-serif">Nov 21</text>
-  <text x="370.0" y="252" font-size="11" fill="#8B95A7" text-anchor="middle" font-family="Segoe UI, sans-serif">Dec 06</text>
-  <text x="700.0" y="252" font-size="11" fill="#8B95A7" text-anchor="middle" font-family="Segoe UI, sans-serif">Dec 21</text>
+  <text x="40.0" y="252" font-size="11" fill="#8B95A7" text-anchor="middle" font-family="Segoe UI, sans-serif">Nov 22</text>
+  <text x="370.0" y="252" font-size="11" fill="#8B95A7" text-anchor="middle" font-family="Segoe UI, sans-serif">Dec 07</text>
+  <text x="700.0" y="252" font-size="11" fill="#8B95A7" text-anchor="middle" font-family="Segoe UI, sans-serif">Dec 22</text>
 </svg>
